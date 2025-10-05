@@ -1,0 +1,48 @@
+body {
+  background-color: rgb(83, 81, 81);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1 {
+  color: rgb(70, 200, 240);
+  text-shadow: 5px 5px 5px black;
+  margin-left: 18rem;
+  margin-top: 8rem;
+}
+.in {
+  border: 0;
+  width: 18rem;
+  height: 2.5rem;
+  border-radius: 0.7rem;
+  background-color: black;
+  color: rgb(70, 200, 240);
+  margin-left: 15rem;
+  padding-left: 1rem;
+  font-size: 1rem;
+  box-shadow: 8px 8px 8px black;
+}
+h4 {
+  font-weight: 500;
+  margin-left: 16rem;
+  font-size: 1.3rem;
+}
+button {
+  border: 0;
+  width: 19rem;
+  height: 2.5rem;
+  border-radius: 0.7rem;
+  background-color: rgb(70, 200, 240);
+  color: black;
+  text-align: center;
+  margin-left: 15.3rem;
+  box-shadow: 8px 8px 8px black;
+  font-size: 1.5rem;
+}
+
+.s1 {
+  font-size: 1.1rem;
+  margin-left: 17rem;
+}
+.s2 {
+  font-size: 1.1rem;
+  color: rgb(70, 200, 240);
+}

@@ -1,0 +1,47 @@
+body {
+  margin: 0%;
+}
+img {
+  width: 25rem;
+  height: 50rem;
+}
+.d1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: pink;
+  width: 100%;
+}
+.d2 {
+  position: absolute;
+  width: 30rem;
+  height: 20rem;
+  background-color: white;
+  margin: 25% 20%;
+}
+h1 {
+  margin-left: 12rem;
+}
+.in {
+  margin-left: 5rem;
+  border: 0;
+  width: 20rem;
+  height: 2.5rem;
+  background-color: lightgrey;
+  color: dimgrey;
+  border-radius: 10rem;
+  text-align: center;
+}
+h4 {
+  color: indianred;
+  margin-left: 10rem;
+  font-weight: 600;
+}
+button {
+  border: 0;
+  width: 20rem;
+  height: 2.5rem;
+  text-align: center;
+  border-radius: 10rem;
+  background-color: lightcoral;
+  color: white;
+  margin-left: 5rem;
+}
